@@ -33,6 +33,9 @@ TAKE_PROFIT_PCT = 7.5  # take-profit above the fill price, %
 COOLDOWN = 8          # steps to wait after an exit before re-entering
 NO_NEW_LAST = 8       # no new entries in the last N steps
 
+# Tuned on the Dec 1-4 practice window: breakout 0.8% / trail 2.0% / TP 7.5%.
+# Scout entries and dip-scalping were measured and rejected (see STRATEGY.md).
+
 
 def after_fee(x):
     return (x * FEE_NUM) // FEE_DEN

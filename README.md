@@ -6,6 +6,8 @@
 
 A patient breakout rider for make.fun's "BTC Ledger: Trade 14 Assets, Keep the Most BTC" bounty, $50 in USDC. It trades ETH, SOL and RAY against BTC on 15-minute candles: flat through the chop, 100% in on a confirmed range breakout, out on a trailing stop, SMA break, or +7.5% take-profit. See STRATEGY.md for the full write-up, measurements, and the honest gap to the board's top entries.
 
+Grade-local on the practice window: 1,057,371,532,029 pBTC (final 1.0738 BTC, worst drawdown 1.53%, 2 trades).
+
 ## Run it
 
 ```sh
